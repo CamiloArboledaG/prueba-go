@@ -1,0 +1,6 @@
+Bill breakdown 
+pie:                      ...7.55 
+cake:                     ...4.6 
+coffee:                   ...12 
+tip:                      ...10 
+total:                    ...34.15 
